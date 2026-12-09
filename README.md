@@ -13,6 +13,8 @@ I build native Windows software and work close to the metal: desktop apps, opera
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Assembly](https://img.shields.io/badge/Assembly-6E7F8D?style=flat&logoColor=white)
+![Lean 4](https://img.shields.io/badge/Lean_4-3d6ac9?style=flat)
+![Agda](https://img.shields.io/badge/Agda-315665?style=flat)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
