@@ -2,7 +2,7 @@
 
 **Systems Programmer | C++ / C · C# · Go**
 
-I build native Windows software and work close to the metal: desktop apps, low-level systems, automation, and reverse engineering. Most of my public work is C++/C-based, with C# for tooling, and Go and Python for research and automation.
+I build native Windows software and work close to the metal: desktop apps, operating systems, low-level systems, automation, and reverse engineering. Most of my public work is C++/C-based, with C# for tooling, and Go and Python for research and automation.
 
 ## Technologies
 
@@ -23,6 +23,14 @@ I build native Windows software and work close to the metal: desktop apps, low-l
 Open-source **C++17** for running independent, general-purpose Windows desktops on shared hardware, with its own applications and interaction while the main desktop stays available. Native management console, guarded child-desktop viewer actions, and verified experiments for secondary-desktop presentation and input. Development preview — exclusive device assignment, recovery, and broader compatibility are still in progress.
 
 [View repository](https://github.com/kazah-png/RETSAR)
+
+## NyxOS
+
+An open-source hobby operating system, built from scratch in C and Assembly: x86_64 higher-half kernel with multitasking, TCP/IP networking, EXT2, ELF userspace, a self-hosting C toolchain and its own language.
+
+**[nyx-os](https://github.com/nyxos-dev/nyx-os)** — the main tree (`v6.5.0-LTS`).
+
+The same OS is rebuilt from scratch in 17 other languages (Rust, C++, Zig, Haskell, Lisp, COBOL…) and ships its own apps: **Hemera** compositor, **Erebus** terminal, **Selene** browser with a from-scratch TLS stack, **Mnemosyne** editor and **Oneiros** neural net trained on its own source. Everything lives under [nyxos-dev](https://github.com/nyxos-dev).
 
 ## Other Work
 
