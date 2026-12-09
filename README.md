@@ -25,6 +25,8 @@ I build native Windows software and work close to the metal: desktop apps, opera
 
 Open-source **C++17** for running independent, general-purpose Windows desktops on shared hardware, with its own applications and interaction while the main desktop stays available. Native management console, guarded child-desktop viewer actions, and verified experiments for secondary-desktop presentation and input. Development preview — exclusive device assignment, recovery, and broader compatibility are still in progress.
 
+**Status:** paused — the physical-multiseat work is blocked on external peripherals for testing.
+
 [View repository](https://github.com/kazah-png/RETSAR)
 
 ## NyxOS
