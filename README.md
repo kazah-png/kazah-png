@@ -1,48 +1,49 @@
-# kazah
+# Hi, I'm Kazah
 
-**Kazah** — Systems programmer working mainly in **C++ / C** and **C#**, with practical experience across **Python**, **Rust**, **Assembly**, and scripting. Native Windows software, low-level systems, automation, and reverse engineering.
+**Systems Programmer | C++ / C · C#**
 
-I like working close to the metal: native desktop apps, OS-level experiments, and tools that talk to hardware and memory directly. Most of my public work is C++/C-based; smaller tools and quick automations lean on Python.
+I build native Windows software and work close to the metal: desktop apps, low-level systems, automation, and reverse engineering. Most of my public work is C++/C-based, with C# for tooling and Python for quick automations.
 
----
+## Technologies
 
-## Languages I work with
+![C++](https://img.shields.io/badge/C++-181818?style=flat-square&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C-181818?style=flat-square&logo=c&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-181818?style=flat-square&logo=csharp&logoColor=white)
+![Python](https://img.shields.io/badge/Python-181818?style=flat-square&logo=python&logoColor=white)
+![Assembly](https://img.shields.io/badge/Assembly-181818?style=flat-square&logoColor=white)
+![Git](https://img.shields.io/badge/Git-181818?style=flat-square&logo=git&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-181818?style=flat-square&logo=windows&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-181818?style=flat-square&logo=githubactions&logoColor=white)
 
-| Strength | Languages |
-| --- | --- |
-| **Primary** | C++17 · C · C# |
-| **Everyday** | Python · Assembly (x86-64) · Bash / scripting |
-| **Exploring** | Rust · Zig · D |
+## Featured Project
 
----
+**[RETSAR — Runtime Environment for Terminal Sharing and Allocation of Resources](https://github.com/kazah-png/RETSAR)**
 
-## Projects
+An open-source **C++17** project for running independent, general-purpose Windows desktops on shared hardware, with its own applications and interaction while the main desktop stays available.
 
-### Retros — paused multiseat experiment
-[RETSAR](https://github.com/kazah-png/RETSAR) (C++) — an open-source C++17 experiment for running independent, general-purpose Windows desktops on shared hardware. Provides a native management console and guarded child-desktop viewer actions. Development preview; physical multiseat still in progress.
+It provides a native management console, guarded child-desktop viewer actions, and verified experiments for secondary-desktop presentation and input. Currently a development preview — exclusive device assignment, recovery, and broader compatibility are still in progress.
+
+**Stack:** C++17, Win32, Windows internals
+
+[View repository](https://github.com/kazah-png/RETSAR)
+
+## Other Work
 
 ### PG2Mod — archived research
-[PG2Mod](https://github.com/kazah-png/PG2Mod) (C++ / C#) — a scoped reverse-engineering experiment building a read-only ESP overlay for **Pixel Gun 2** (PC) via an in-process IL2CPP / Fusion memory bridge. Proved the full pipeline — live enemy boxes, real-camera view-projection, and crash-safe SEH-guarded rendering. **Archived** as a feasibility study on 2026-12-03.
+[PG2Mod](https://github.com/kazah-png/PG2Mod) (C++ / C#) — a scoped reverse-engineering experiment: a read-only ESP overlay for **Pixel Gun 2** (PC) built over an in-process IL2CPP / Fusion memory bridge. Proved the full pipeline — live enemy boxes, real-camera view-projection, and crash-safe SEH-guarded rendering. **Archived** as a feasibility study on 2026-12-03.
 
-### Zzen Automation — visual automation tools
+### Zzen Automation
+
 | Project | Description |
 | --- | --- |
-| [Zzen](https://github.com/zzen-automation/Zzen) | Native C++ desktop app that auto-repeats Chronicle matches in *Inazuma Eleven: Victory Road*. |
-| [R-Zzen](https://github.com/zzen-automation/R-Zzen) | Native C++ desktop app for visual automation in Roblox *Army Commander Tycoon* (construction, prestige, anti-AFK). |
+| [Zzen](https://github.com/zzen-automation/Zzen) | Native C++ desktop app auto-repeating *Inazuma Eleven: Victory Road* matches. |
+| [R-Zzen](https://github.com/zzen-automation/R-Zzen) | Native C++ desktop app for visual automation in Roblox *Army Commander Tycoon*. |
 
----
+## Areas of Interest
 
-## NyxOS — development paused
-[NyxOS](https://github.com/nyxos-dev/nyx-os) (C / Assembly) is an x86_64 operating-system project — graphical desktop, TCP/IP networking, POSIX-style userspace, QEMU + physical UEFI. Paused while I deepen my background in OS internals, compilers, and architecture before returning to it.
-
-<details>
-<summary>NyxOS public projects</summary>
-
-- **Core:** [NyxOS](https://github.com/nyxos-dev/nyx-os) · [Ports](https://github.com/nyxos-dev/ports)
-- **Language implementations:** [C](https://github.com/nyxos-dev/nyx-os) · [Assembly](https://github.com/nyxos-dev/NyxOS-Asm) · [C++](https://github.com/nyxos-dev/NyxOS-Cpp) · [C#](https://github.com/nyxos-dev/NyxOS-CSharp) · [Rust](https://github.com/nyxos-dev/NyxOS-Rust) · [Go](https://github.com/nyxos-dev/NyxOS-Go) · and more
-- **Desktop:** [Hemera](https://github.com/nyxos-dev/hemera) (compositor) · [Erebus](https://github.com/nyxos-dev/erebus) (terminal/`nyxsh`) · [Selene](https://github.com/nyxos-dev/selene) (browser) · [Mnemosyne](https://github.com/nyxos-dev/mnemosyne) (editor) · [Oneiros](https://github.com/nyxos-dev/oneiros) (neural-network experiment)
-
-</details>
+- Low-level systems and operating-system internals
+- Reverse engineering and interoperability
+- Native desktop software and visual automation
 
 ---
 
