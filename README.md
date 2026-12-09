@@ -2,7 +2,7 @@
 
 **Systems Programmer | C++ / C · C# · Go**
 
-I build native Windows software and work close to the metal: desktop apps, operating systems, low-level systems, automation, and reverse engineering. Most of my public work is C++/C-based, with C# for tooling, and Go and Python for research and automation.
+I build native Windows software and work close to the metal: desktop apps, operating systems, low-level systems, automation, and reverse engineering. Most of my public work is C++/C-based, with C# for tooling, and Go and Python for research and automation. Lately I have been writing formal proofs in Agda and Lean 4.
 
 ## Technologies
 
@@ -10,6 +10,7 @@ I build native Windows software and work close to the metal: desktop apps, opera
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=csharp&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Assembly](https://img.shields.io/badge/Assembly-6E7F8D?style=flat&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
@@ -32,6 +33,11 @@ An open-source hobby operating system, built from scratch in C and Assembly: x86
 
 The same OS is rebuilt from scratch in 17 other languages (Rust, C++, Zig, Haskell, Lisp, COBOL…) and ships its own apps: **Hemera** compositor, **Erebus** terminal, **Selene** browser with a from-scratch TLS stack, **Mnemosyne** editor and **Oneiros** neural net trained on its own source. Everything lives under [nyxos-dev](https://github.com/nyxos-dev).
 
+## Research
+
+- **[ATHANOR](https://github.com/kazah-png/athanor)** · `Rust` + `Lean 4` — autonomous mathematical discovery: it proposes conjectures, searches for counterexamples and attempts bounded proofs, and accepts a result only when the Lean 4 kernel checks it.
+- **[Σ∞](https://github.com/kazah-png/sigma-infinity)** · `Agda` — the Transfinite Computation Laboratory: a formally verified study of ordinals, Turing / oracle / infinite-time / BSS machines and their semantics, with no postulates.
+
 ## Other Work
 
 - **[RedSquad](https://github.com/kazah-png/RedSquad)** · `Go` — agentic red-team orchestration: autonomous agents, escalating capability levels, RoE gate, live SSE dashboard and reports.
@@ -50,6 +56,7 @@ The same OS is rebuilt from scratch in 17 other languages (Rust, C++, Zig, Haske
 - Low-level systems and operating-system internals
 - Reverse engineering and interoperability
 - Native desktop software and visual automation
+- Formal verification and proof assistants (Agda, Lean 4)
 
 ---
 
