@@ -21,13 +21,11 @@ I build native Windows software and work close to the metal: desktop apps, opera
 
 ## Featured Project
 
-**[RETSAR — Runtime Environment for Terminal Sharing and Allocation of Resources](https://github.com/kazah-png/RETSAR)**
+**[Σ∞ — The Transfinite Computation Laboratory](https://github.com/kazah-png/sigma-infinity)**
 
-Open-source **C++17** for running independent, general-purpose Windows desktops on shared hardware, with its own applications and interaction while the main desktop stays available. Native management console, guarded child-desktop viewer actions, and verified experiments for secondary-desktop presentation and input. Development preview — exclusive device assignment, recovery, and broader compatibility are still in progress.
+A formally verified laboratory for unconventional models of computation — ordinals, Turing / oracle / accelerating / infinite-time / BSS machines and their semantics — written in **Agda** with no postulates: 27 modules that all type-check, no axioms, no unsafe features. Every claim is a proof term and every model has an executable step function.
 
-**Status:** paused — the physical-multiseat work is blocked on external peripherals for testing.
-
-[View repository](https://github.com/kazah-png/RETSAR)
+[View repository](https://github.com/kazah-png/sigma-infinity)
 
 ## NyxOS
 
@@ -40,10 +38,10 @@ The same OS is rebuilt from scratch in 17 other languages (Rust, C++, Zig, Haske
 ## Research
 
 - **[ATHANOR](https://github.com/kazah-png/athanor)** · `Rust` + `Lean 4` — autonomous mathematical discovery: it proposes conjectures, searches for counterexamples and attempts bounded proofs, and accepts a result only when the Lean 4 kernel checks it.
-- **[Σ∞](https://github.com/kazah-png/sigma-infinity)** · `Agda` — the Transfinite Computation Laboratory: a formally verified study of ordinals, Turing / oracle / infinite-time / BSS machines and their semantics, with no postulates.
 
 ## Other Work
 
+- **[RETSAR](https://github.com/kazah-png/RETSAR)** · `C++17` — independent general-purpose Windows desktops on shared hardware, with a native management console and guarded child-desktop viewer actions. *Paused — the physical-multiseat work is blocked on external peripherals for testing.*
 - **[RedSquad](https://github.com/kazah-png/RedSquad)** · `Go` — agentic red-team orchestration: autonomous agents, escalating capability levels, RoE gate, live SSE dashboard and reports.
 - **[Xpider](https://github.com/kazah-png/xpider)** · `Python` — experimental x86-64 / PE research runtime for self-authored test binaries.
 - **[PG2Mod](https://github.com/kazah-png/PG2Mod)** · `C++ / C#` — read-only ESP feasibility study for Pixel Gun 2 (IL2CPP). *Archived 2026-12-03.*
@@ -64,4 +62,4 @@ The same OS is rebuilt from scratch in 17 other languages (Rust, C++, Zig, Haske
 
 ---
 
-[RETSAR](https://github.com/kazah-png/RETSAR) · [RedSquad](https://github.com/kazah-png/RedSquad) · [Xpider](https://github.com/kazah-png/xpider) · [NyxOS](https://github.com/nyxos-dev) · [Zzen Automation](https://github.com/zzen-automation)
+[Σ∞](https://github.com/kazah-png/sigma-infinity) · [ATHANOR](https://github.com/kazah-png/athanor) · [RETSAR](https://github.com/kazah-png/RETSAR) · [NyxOS](https://github.com/nyxos-dev) · [RedSquad](https://github.com/kazah-png/RedSquad) · [Xpider](https://github.com/kazah-png/xpider) · [Zzen Automation](https://github.com/zzen-automation)
