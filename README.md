@@ -6,14 +6,14 @@ I build native Windows software and work close to the metal: desktop apps, low-l
 
 ## Technologies
 
-![C++](https://img.shields.io/badge/C++-181818?style=flat-square&logo=cplusplus&logoColor=white)
-![C](https://img.shields.io/badge/C-181818?style=flat-square&logo=c&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-181818?style=flat-square&logo=csharp&logoColor=white)
-![Python](https://img.shields.io/badge/Python-181818?style=flat-square&logo=python&logoColor=white)
-![Assembly](https://img.shields.io/badge/Assembly-181818?style=flat-square&logoColor=white)
-![Git](https://img.shields.io/badge/Git-181818?style=flat-square&logo=git&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-181818?style=flat-square&logo=windows&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-181818?style=flat-square&logo=githubactions&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=csharp&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Assembly](https://img.shields.io/badge/Assembly-6E7F8D?style=flat&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 
 ## Featured Project
 
@@ -23,7 +23,9 @@ An open-source **C++17** project for running independent, general-purpose Window
 
 It provides a native management console, guarded child-desktop viewer actions, and verified experiments for secondary-desktop presentation and input. Currently a development preview — exclusive device assignment, recovery, and broader compatibility are still in progress.
 
-**Stack:** C++17, Win32, Windows internals
+![C++17](https://img.shields.io/badge/C%2B%2B17-00599C?style=flat&logo=cplusplus&logoColor=white)
+![Win32](https://img.shields.io/badge/Win32-0078D6?style=flat&logo=windows&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-181818?style=flat&logo=windows&logoColor=white)
 
 [View repository](https://github.com/kazah-png/RETSAR)
 
@@ -31,6 +33,10 @@ It provides a native management console, guarded child-desktop viewer actions, a
 
 ### PG2Mod — archived research
 [PG2Mod](https://github.com/kazah-png/PG2Mod) (C++ / C#) — a scoped reverse-engineering experiment: a read-only ESP overlay for **Pixel Gun 2** (PC) built over an in-process IL2CPP / Fusion memory bridge. Proved the full pipeline — live enemy boxes, real-camera view-projection, and crash-safe SEH-guarded rendering. **Archived** as a feasibility study on 2026-12-03.
+
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=csharp&logoColor=white)
+![Archived](https://img.shields.io/badge/Archived-555555?style=flat&logoColor=white)
 
 ### Zzen Automation
 
