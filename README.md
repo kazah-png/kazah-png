@@ -95,9 +95,3 @@ Lately: proofs in Agda and Lean 4.
 
 <sub>**rebuilds**</sub>
 [rust](https://github.com/nyxos-dev/NyxOS-Rust) · [c++](https://github.com/nyxos-dev/NyxOS-Cpp) · [zig](https://github.com/nyxos-dev/NyxOS-Zig) · [d](https://github.com/nyxos-dev/NyxOS-D) · [nim](https://github.com/nyxos-dev/NyxOS-Nim) · [go](https://github.com/nyxos-dev/NyxOS-Go) · [ada](https://github.com/nyxos-dev/NyxOS-Ada) · [asm](https://github.com/nyxos-dev/NyxOS-Asm) · [odin](https://github.com/nyxos-dev/NyxOS-Odin) · [hare](https://github.com/nyxos-dev/NyxOS-Hare) · [lisp](https://github.com/nyxos-dev/NyxOS-Lisp) · [swift](https://github.com/nyxos-dev/NyxOS-Swift) · [c#](https://github.com/nyxos-dev/NyxOS-CSharp) · [ocaml](https://github.com/nyxos-dev/NyxOS-OCaml) · [haskell](https://github.com/nyxos-dev/NyxOS-Haskell) · [pascal](https://github.com/nyxos-dev/NyxOS-Pascal) · [cobol](https://github.com/nyxos-dev/NyxOS-COBOL)
-
----
-
-<div align="center">
-<sub>c · c++ · c# nerd</sub>
-</div>
