@@ -108,16 +108,3 @@ Lately: proofs in Agda and Lean 4.
 <div align="center">
 <sub>c · c++ · c# nerd</sub>
 </div>
-
-<!--
-optional components — uncomment when you want them
-
-stats card
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=kazah-png&hide_title=true&hide_border=true&show_icons=true&bg_color=00000000&text_color=8a8a8a&icon_color=8a8a8a&include_all_commits=true&count_private=true" />
-top languages
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kazah-png&layout=compact&hide_title=true&hide_border=true&bg_color=00000000&text_color=8a8a8a&langs_count=8" />
-streak
-<img src="https://streak-stats.demolab.com/?user=kazah-png&hide_border=true&background=00000000&ring=8a8a8a&fire=8a8a8a&currStreakLabel=8a8a8a&sideLabels=8a8a8a&dates=6a6a6a&currStreakNum=8a8a8a&sideNums=8a8a8a" />
-activity
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kazah-png&bg_color=00000000&color=8a8a8a&line=8a8a8a&point=ffffff&hide_border=true" />
--->
