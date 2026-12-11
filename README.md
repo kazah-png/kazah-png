@@ -14,7 +14,7 @@ Lately: proofs in Agda and Lean 4.
 <img src="https://img.shields.io/github/stars/kazah-png?style=flat-square&label=stars&labelColor=0d0d0d&color=262626" />
 <img src="https://img.shields.io/github/followers/kazah-png?style=flat-square&label=followers&labelColor=0d0d0d&color=262626&logo=github&logoColor=white" />
 <img src="https://img.shields.io/github/stars/nyxos-dev?style=flat-square&label=nyxos-dev&labelColor=0d0d0d&color=262626" />
-<img src="https://img.shields.io/badge/repos-17-262626?style=flat-square&labelColor=0d0d0d" />
+<img src="https://img.shields.io/badge/repos-15-262626?style=flat-square&labelColor=0d0d0d" />
 
 </div>
 
@@ -102,10 +102,6 @@ Lately: proofs in Agda and Lean 4.
 | :-- | :-- | :-- |
 | **[Zzen](https://github.com/zzen-automation/Zzen)** | `C++` | Chronicle farming companion for Inazuma Eleven: Victory Road. |
 | **[R-Zzen](https://github.com/zzen-automation/R-Zzen)** | `C++` | Visual automation for Roblox: Army Commander Tycoon. |
-
-### 06 · private
-
-`Mir4Base` &nbsp;·&nbsp; `worldwidebrief-automation`
 
 ---
 
